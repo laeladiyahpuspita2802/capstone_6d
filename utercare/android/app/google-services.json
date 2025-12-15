@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1040841326522",
+    "project_id": "utercare",
+    "storage_bucket": "utercare.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1040841326522:android:01c1cd8824fdbd04f26783",
+        "android_client_info": {
+          "package_name": "com.example.utercare"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1040841326522-5gbggvnfnkfj95ma3a9dlfc0u2l7b319.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.utercare",
+            "certificate_hash": "d3769c5650494bd94d83b5f7e78f477a2cb2b32d"
+          }
+        },
+        {
+          "client_id": "1040841326522-0u249ptgm65u3lr2uc0n1qahioqklca8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD9c_VwSw9uhUsG695TUCSnpMCdJdf6deI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1040841326522-0u249ptgm65u3lr2uc0n1qahioqklca8.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

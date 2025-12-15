@@ -1,0 +1,54 @@
+plugins {
+    id "com.android.application"
+    id "kotlin-android"
+    id "dev.flutter.flutter-gradle-plugin"
+}
+
+android {
+    namespace = "com.example.utercare"
+    compileSdk = 35
+    ndkVersion = flutter.ndkVersion
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_1_8
+        targetCompatibility = JavaVersion.VERSION_1_8
+    }
+
+    kotlinOptions {
+        jvmTarget = JavaVersion.VERSION_1_8
+    }
+
+    defaultConfig {
+        applicationId = "com.example.utercare"
+        minSdk = 23
+        targetSdk = 35
+        ndkVersion = "25.2.9519653"
+        versionCode = 1
+        versionName = "1.0"
+    }
+
+    buildTypes {
+    release {
+        // Aktifkan minify dan shrink
+        minifyEnabled true
+        shrinkResources true
+
+        // Pakai file proguard custom kamu
+        proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+
+        // Gunakan debug signing config jika belum buat release keystore
+        signingConfig signingConfigs.debug
+    }
+}
+}
+
+flutter {
+    source = "../.."
+}
+
+apply plugin: 'com.google.gms.google-services'
+
+dependencies {
+    implementation 'com.google.mlkit:pose-detection:18.0.0-beta5'
+    implementation 'com.google.mlkit:pose-detection-accurate:18.0.0-beta5'
+}
